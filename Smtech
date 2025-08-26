@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ha">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SM Technologies</title>
+  <style>
+    :root{--bg:#0f172a;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--accent:#22c55e;}
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;background:linear-gradient(180deg,#0b1220,#0f172a);color:var(--text)}
+    header{padding:20px 16px;text-align:center;border-bottom:1px solid #1f2937;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .wrap{max-width:1100px;margin:0 auto;padding:16px}
+    header img.logo{max-height:60px}
+    header strong{font-size:20px;margin-left:8px;color:var(--text)}
+    .brand{display:flex;align-items:center;gap:10px}
+    nav{display:flex;gap:14px;flex-wrap:wrap}
+    nav a{color:var(--text);text-decoration:none;padding:6px 12px;border-radius:999px;transition:all .3s}
+    nav a:hover{background:var(--accent);color:#06210f}
+    .hero{display:grid;gap:20px;align-items:center;padding:60px 0;text-align:center}
+    .hero img{max-height:140px;margin:0 auto}
+    .hero h1{font-size:clamp(30px,6vw,48px);margin:12px 0 0}
+    .hero p{color:var(--muted);margin:8px auto;max-width:600px;font-size:18px}
+    .cta{margin-top:20px;display:inline-block;padding:14px 22px;background:var(--accent);color:#06210f;border-radius:12px;text-decoration:none;font-weight:600;transition:all .3s}
+    .cta:hover{background:#16a34a}
+    .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin:32px 0}
+    .card{background:var(--card);border:1px solid #1f2937;border-radius:16px;padding:20px;box-shadow:0 6px 20px rgba(0,0,0,.25);transition:transform .3s}
+    .card:hover{transform:translateY(-4px)}
+    .card h3{margin:0 0 10px;font-size:20px;color:var(--accent)}
+    .card p{margin:0;color:var(--muted);line-height:1.5}
+    section h2{font-size:26px;margin:8px 0 20px;text-align:center;color:var(--accent)}
+    footer{padding:24px 16px;border-top:1px solid #1f2937;color:var(--muted);text-align:center;margin-top:40px}
+    img.logo-footer{max-height:50px;margin-bottom:10px}
+    form{display:grid;gap:12px;max-width:500px;margin:0 auto;text-align:left}
+    input, textarea{padding:12px;border-radius:8px;border:1px solid #374151;background:#1f2937;color:var(--text);font-size:16px}
+    input:focus, textarea:focus{outline:none;border-color:var(--accent)}
+    button{padding:12px 20px;background:var(--accent);color:#06210f;font-weight:600;border:none;border-radius:10px;cursor:pointer;transition:all .3s}
+    button:hover{background:#16a34a}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="brand">
+      <img src="logo.png" alt="SM Technologies Logo" class="logo" />
+      <strong>SM Technologies</strong>
+    </div>
+    <nav>
+      <a href="#fara">Fara</a>
+      <a href="#game">Game da Mu</a>
+      <a href="#ayyuka">Ayyuka</a>
+      <a href="#tuntuba">Tuntuba</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" id="fara">
+      <img src="logo.png" alt="SM Technologies Logo" />
+      <h1>Barka da zuwa SM Technologies! 👋</h1>
+      <p>Mu ƙwararrun masu bayar da shawara da koyarwa a fannin fasaha, POS, kasuwanci, da kuma sadarwa a harshen Hausa. Wannan shafi yana taimaka maka samun bayanai da hanyoyin sadarwa da sauri.</p>
+      <a class="cta" href="#tuntuba">Tuntuɓe mu</a>
+    </section>
+
+    <section id="game">
+      <h2>Game da Mu</h2>
+      <div class="card">
+        <p>SM Technologies an kafa shi ne domin tallafawa al’umma wajen fahimtar fasaha, kasuwanci, da kare kansu daga asara musamman a harkar POS. Muna kuma samar da koyarwa a harshen Hausa domin sauƙaƙe fahimta.</p>
+      </div>
+    </section>
+
+    <section id="ayyuka">
+      <h2>Ayyuka/Abubuwan da muke yi</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Koyarwa</h3>
+          <p>Darussa a Hausa: amfani da kwamfuta, social media, da tsare-tsaren kasuwanci.</p>
+        </div>
+        <div class="card">
+          <h3>POS & Taimako</h3>
+          <p>Shawara game da POS business, kariya daga asara, da bin ka'idoji.</p>
+        </div>
+        <div class="card">
+          <h3>Bidiyo & YouTube</h3>
+          <p>Ƙirƙirar bidiyo da thumbnails don yada ilimi da koyarwa.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tuntuba">
+      <h2>Tuntuɓa</h2>
+      <div class="card">
+        <p>Za ka iya tuntuɓe mu ta WhatsApp ko imel, ko kuma ka cike wannan form ɗin kai tsaye:</p>
+        <p><a class="cta" href="https://wa.me/2347062378662" target="_blank" rel="noopener">WhatsApp</a></p>
+        <p>Imel: <a href="mailto:sanusi@example.com">sanusi@example.com</a></p>
+        <form onsubmit="event.preventDefault(); alert('Sakonka ya tura!');">
+          <label>Sunan ka:</label>
+          <input type="text" required />
+          <label>Imel:</label>
+          <input type="email" required />
+          <label>Sako:</label>
+          <textarea rows="4" required></textarea>
+          <button type="submit">Aika Sako</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img src="logo.png" alt="SM Technologies Logo" class="logo-footer" />
+    <p>© <span id="y"></span> SM Technologies. Duk haƙƙi na musamman.</p>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
